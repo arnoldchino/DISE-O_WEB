@@ -1,0 +1,288 @@
+/* --- Configuración General --- */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  background-color: #eeebeb;
+  color: #333; /* Color de texto base más oscuro para legibilidad */
+  line-height: 1.6;
+}
+
+/* --- Cabecera y Navegación --- */
+header {
+    background-color: #ba4892; /* Movido de nav a header */
+    padding: 12px 0;
+    box-shadow: 0 2px 10px rgba(225, 3, 3, 0.3);
+    border-bottom: 3px solid #92cf30;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  color: #1a1818; /* Color más legible */
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s; /* REQUISITO: Transición (1) */
+}
+
+nav ul li a:hover,
+nav ul li a.active { /* Estilo para la página activa */
+  background-color: #1f2833;
+  color: #66fcf1;
+}
+
+/* --- Contenido Principal --- */
+main {
+  max-width: 1200px; /* Centra el contenido */
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+h1, h2, h3, h4 {
+  text-align: center;
+  margin-top: 40px;
+  color: #0a2383;
+}
+
+.h1, .h2, .h3 {
+  border-bottom: 3px solid #0b0c10;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin: 40px 0;
+}
+
+p {
+  max-width: 900px;
+  margin: 0 auto 30px;
+  font-size: 1rem;
+  text-align: justify;
+  color: #090808;
+}
+
+ul {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  background: #cecbcd;
+  padding: 20px 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+
+/* --- Imágenes y Multimedia (Requisitos) --- */
+img {
+  width: 90%;
+  max-width: 400px;
+  border-radius: 12px;
+  display: block;
+  margin: 25px auto;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+figure {
+    margin: 20px auto;
+    text-align: center;
+}
+
+figcaption {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 8px;
+}
+
+/* REQUISITO: Propiedad CSS (filtro) */
+.img-con-filtro {
+    filter: grayscale(30%) opacity(90%);
+}
+
+.logo-svg {
+    width: 150px;
+    height: 150px;
+}
+
+/* --- Tabla (Requisito) --- */
+.tabla-estilizada {
+    width: 80%;
+    max-width: 800px;
+    margin: 30px auto;
+    border-collapse: collapse;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.tabla-estilizada th,
+.tabla-estilizada td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.tabla-estilizada thead th {
+    background-color: #0a2383;
+    color: #fff;
+    font-weight: 600;
+}
+
+.tabla-estilizada tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+.tabla-estilizada tbody tr:hover {
+    background-color: #e6f7ff;
+}
+
+
+/* --- Formulario (Requisito) --- */
+.formulario-contacto {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.form-grupo {
+    margin-bottom: 20px;
+}
+
+.form-grupo label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-grupo input[type="text"],
+.form-grupo input[type="email"],
+.form-grupo select,
+.form-grupo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Asegura que el padding no afecte el ancho */
+}
+
+.btn-enviar {
+    background-color: #0a2383;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #1f2833;
+}
+
+
+/* --- Animación (Requisito) --- */
+/* REQUISITO: Animación (2) */
+.fade-in {
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* --- Pie de Página --- */
+footer {
+  background-color: #5ea9c7;
+  color: #101010; /* Color más legible */
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+  border-top: 3px solid #92cf30;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+footer p {
+  margin: 5px 0;
+  text-align: center; /* Centrar texto en footer */
+}
+
+footer a {
+  color: #0d131a;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 8px; 
+}
+
+footer a:hover {
+  color: #ffffff; 
+}
+
+.redes a {
+  margin: 0 10px;
+}
+
+/* --- Diseño Responsivo --- */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  p {
+    padding: 0 20px;
+    text-align: left;
+  }
+
+  ul {
+    padding: 15px 25px;
+  }
+
+  .tabla-estilizada {
+      width: 100%;
+      font-size: 0.9rem;
+  }
+}
